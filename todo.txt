@@ -1,0 +1,4 @@
+i[ ] Learn Git
+[ ] Make my first commit
+[ ] Push code to GitHub
+
